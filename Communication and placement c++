@@ -1,0 +1,50 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class communication
+{
+public:
+    string voc;
+
+    communication()
+    {
+        voc = "C";
+        lang = "I";
+        hardges = "I";
+        sove = 2;
+        display();
+    }
+
+    void display()
+    {
+        cout << "Good communication";
+        cout << " needs more voc";
+        cout << " Class placement: public coding";
+    }
+
+    string lang;
+    string hardges;
+    int sove;
+};
+
+class placement
+{
+public:
+    int rank;
+
+    void fin()
+    {
+        cout << "Placement";
+    }
+};
+
+int main()
+{
+    placement p;
+    communication c;
+
+    p.fin();
+
+    return 0;
+}
