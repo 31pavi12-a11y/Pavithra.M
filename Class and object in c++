@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+class Student
+{
+public:
+    int rollno = 101;
+
+    void display()
+    {
+        cout << "Roll Number = " << rollno;
+    }
+};
+
+int main()
+{
+    Student s;
+    s.display();
+
+    return 0;
+}
